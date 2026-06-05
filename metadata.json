@@ -1,0 +1,8 @@
+{
+  "name": "Remix: GlowCare Store",
+  "description": "Premium e-commerce experience for beauty and personal care retail, featuring interactive 3D apothecary inspect models, custom shipment tracking, and a smart beauty advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
